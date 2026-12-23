@@ -1,6 +1,6 @@
 ---
 name: html-presentation-style
-description: "Create or restyle a self-contained HTML presentation using Surjit's presentation design systems. Use whenever the user asks for an HTML deck, web presentation, interactive presentation, flowing presentation page, slide-like HTML presentation, or asks to apply Style 1 / Carbon workbench or Style 2 / Lifesphere editorial styling. First obtain or accept the layout type (flowing or slides) and style name (Style 1 or Style 2)."
+description: "Create or restyle a self-contained HTML presentation using Surjit's presentation design systems. Use whenever the user asks for an HTML deck, web presentation, interactive presentation, flowing presentation page, slide-like HTML presentation, or asks to apply Style 1 / Carbon workbench, Style 2 / Lifesphere editorial, or Style 3 / IBM brand-kit styling. First obtain or accept the layout type (flowing or slides) and style name (Style 1, Style 2, or Style 3)."
 ---
 
 # HTML presentation style
@@ -17,14 +17,15 @@ Every use of this skill takes these two inputs:
 2. **Style name**
    - **Style 1 — Carbon workbench** — IBM Carbon-inspired, information-dense, calm, and operational.
    - **Style 2 — Lifesphere editorial** — art-directed editorial plates: warm paper, expressive type, a deliberately constrained single-ink look.
+   - **Style 3 — IBM brand-kit** — clean corporate storytelling: white canvas, ice-blue regional washes, vivid IBM-blue markers, and open asymmetric composition.
 
 ### Input protocol
 
-If either choice is explicitly given, use it without asking again. Accept concise inputs such as `flowing / style 1`, `slides, Lifesphere`, or `Carbon flow`.
+If either choice is explicitly given, use it without asking again. Accept concise inputs such as `flowing / style 1`, `slides, Lifesphere`, `Style 3 slides`, `IBM brand kit`, or `Carbon flow`.
 
 If one or both choices are absent, ask **only** for the missing choice(s) before writing or changing the presentation:
 
-> Which presentation treatment should I use? Please choose a layout (**Flowing** or **Slides**) and a style (**Style 1 — Carbon workbench** or **Style 2 — Lifesphere editorial**).
+> Which presentation treatment should I use? Please choose a layout (**Flowing** or **Slides**) and a style (**Style 1 — Carbon workbench**, **Style 2 — Lifesphere editorial**, or **Style 3 — IBM brand-kit**).
 
 Do not silently select a style when the user has not chosen one. If the user asks for a hybrid, use the chosen style’s visual language and the chosen layout’s runtime; do not combine both visual languages on a page unless they explicitly request an intentional transition.
 
@@ -51,6 +52,7 @@ Use Google Fonts only when network access is acceptable. Always give solid syste
 3. Read the matching style reference:
    - Style 1: [references/style-1-carbon-workbench.md](references/style-1-carbon-workbench.md)
    - Style 2: [references/style-2-lifesphere-editorial.md](references/style-2-lifesphere-editorial.md)
+   - Style 3: [references/style-3-ibm-brand-kit.md](references/style-3-ibm-brand-kit.md)
 4. Read [references/layouts-and-runtime.md](references/layouts-and-runtime.md) for the selected layout. Copy and adapt its runtime rather than inventing partial navigation.
 5. Read [references/svg-diagrams.md](references/svg-diagrams.md) before creating an SVG diagram or motion.
 6. Keep all tokens at the beginning of the document. Build components from the selected style’s rules only.
@@ -64,6 +66,8 @@ Use Google Fonts only when network access is acceptable. Always give solid syste
 | Interactive analysis, tabbed workbench, evidence review | Flowing + Style 1 |
 | Vision, manifesto, concept paper, personal/cultural story | Slides + Style 2 |
 | Minimal high-craft executive narrative | Slides + Style 2 |
+| Executive business story, delivery proposition, client-facing capability narrative | Slides + Style 3 |
+| Clean corporate overview, roadmap, or lightweight operating model | Flowing or Slides + Style 3 |
 | An unusual pairing requested by the user | Honour it; use the selected layout runtime and selected visual language |
 
 ## Content and composition rules
@@ -118,5 +122,6 @@ Each style reference defines paired theme tokens. Theme switching must:
 
 - [Style 1 — Carbon workbench](references/style-1-carbon-workbench.md)
 - [Style 2 — Lifesphere editorial](references/style-2-lifesphere-editorial.md)
+- [Style 3 — IBM brand-kit](references/style-3-ibm-brand-kit.md)
 - [Layouts and runtime](references/layouts-and-runtime.md)
 - [SVG diagrams and subtle animation](references/svg-diagrams.md)

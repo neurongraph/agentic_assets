@@ -26,6 +26,13 @@ SVG diagrams are part of the presentation’s argument. They must make structure
 - Use rings, ruled rectangles, fine lines, and editorial labels. The diagram should read as a printed plate.
 - The enclosing border and caption strip are part of the diagram composition.
 
+### Style 3 — IBM brand-kit
+
+- Build diagrams primarily with `--ink` structural lines over a white `--surface` panel or an `--ice-blue` regional field.
+- Use `--brand-blue` for the primary route, active decision, or selected system component. Use `--lavender` only for a consistently labelled secondary category.
+- Prefer spatial grouping with ice-blue regions over enclosing every component in a heavy border.
+- Small flat vector glyphs and thin circular geometries are allowed if they communicate type or status. They are not decoration.
+
 ## Safe motion
 
 Motion should reveal a flow, not decorate a static diagram. Limit a diagram to one motion idea: for example, a dashed path moving or one small dot travelling along a connector.
